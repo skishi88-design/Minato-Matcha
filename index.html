@@ -277,6 +277,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
   .ft-links{justify-content:center;flex-wrap:wrap}
   .ft-copy{text-align:center}
 }
+@media(max-width:768px){.nav-links{gap:18px}.nav-cta{padding:7px 12px;font-size:10px;letter-spacing:0.08em;white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -285,6 +286,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
   <div class="nav-w">
     <div class="nav-links">
       <a href="journal.html" class="nav-a">Journal</a>
+      <a href="recipes/" class="nav-a">Recipes</a>
       <a href="about.html" class="nav-a">About</a>
     </div>
     <button class="nav-cta" onclick="document.getElementById('waitlist-form').scrollIntoView({behavior:'smooth'})">Contact Us</button>
